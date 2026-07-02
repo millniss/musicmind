@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.streamlit/
+*.pyc
+.DS_Store
+
+# тяжёлые исходные датасеты — легко переcкачать по ссылкам из README/PLAN.md
+data/raw/

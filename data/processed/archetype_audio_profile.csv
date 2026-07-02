@@ -1,0 +1,6 @@
+archetype,danceability,energy,acousticness,instrumentalness,valence,speechiness
+Contemporary,0.658,0.824,0.063,0.276,0.38,0.089
+Intense,0.521,0.73,0.15,0.066,0.536,0.057
+Mellow,0.668,0.603,0.279,0.083,0.5,0.118
+Sophisticated,0.657,0.715,0.159,0.057,0.496,0.091
+Unpretentious,0.721,0.699,0.166,0.021,0.601,0.146

@@ -1,0 +1,112 @@
+{
+  "Contemporary": {
+    "review_count": 1994,
+    "avg_score": 7.07,
+    "avg_sentiment": 0.119,
+    "top_words": [
+      "techno",
+      "music",
+      "house",
+      "electronic",
+      "dance",
+      "tracks",
+      "dj",
+      "ambient",
+      "bass",
+      "dubstep",
+      "synth",
+      "beats",
+      "mix",
+      "electro",
+      "track"
+    ]
+  },
+  "Intense": {
+    "review_count": 9795,
+    "avg_score": 6.95,
+    "avg_sentiment": 0.112,
+    "top_words": [
+      "band",
+      "rock",
+      "guitar",
+      "songs",
+      "punk",
+      "bands",
+      "indie",
+      "metal",
+      "guitars",
+      "song",
+      "lyrics",
+      "guitarist",
+      "drummer",
+      "ve",
+      "riffs"
+    ]
+  },
+  "Unpretentious": {
+    "review_count": 2062,
+    "avg_score": 7.03,
+    "avg_sentiment": 0.11,
+    "top_words": [
+      "rap",
+      "rapper",
+      "hop",
+      "hip",
+      "rappers",
+      "mixtape",
+      "raps",
+      "rapping",
+      "beats",
+      "lil",
+      "gucci",
+      "mc",
+      "wayne",
+      "flow",
+      "kanye"
+    ]
+  },
+  "Sophisticated": {
+    "review_count": 1092,
+    "avg_score": 7.42,
+    "avg_sentiment": 0.12,
+    "top_words": [
+      "jazz",
+      "music",
+      "piece",
+      "composer",
+      "pieces",
+      "noise",
+      "classical",
+      "eno",
+      "fennesz",
+      "work",
+      "ensemble",
+      "musicians",
+      "electronic",
+      "davis",
+      "hecker"
+    ]
+  },
+  "Mellow": {
+    "review_count": 1087,
+    "avg_score": 6.9,
+    "avg_sentiment": 0.13,
+    "top_words": [
+      "pop",
+      "love",
+      "disco",
+      "soul",
+      "björk",
+      "voice",
+      "funk",
+      "singer",
+      "girl",
+      "beyoncé",
+      "dance",
+      "song",
+      "jackson",
+      "madonna",
+      "synth"
+    ]
+  }
+}

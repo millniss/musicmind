@@ -82,14 +82,19 @@ Python, pandas, scikit-learn (K-Means, PCA), TextBlob (sentiment), TF-IDF (sciki
 git clone <repo-url>
 cd musicmind
 python3 -m venv venv && source venv/bin/activate
+
+# демо (лёгкий набор зависимостей: streamlit, pandas, numpy, plotly)
 pip install -r requirements.txt
-
-# ноутбуки (данные уже скачаны в data/raw/, обработанные результаты — в data/processed/)
-jupyter notebook notebooks/
-
-# демо
 streamlit run app/app.py
+
+# ноутбуки — нужен более полный стек (sklearn, textblob, wordcloud и т.д.),
+# данные уже скачаны в data/raw/, обработанные результаты — в data/processed/
+pip install -r notebooks/requirements-notebooks.txt
+jupyter notebook notebooks/
 ```
+
+> `requirements.txt` в корне намеренно содержит только то, что нужно демо — так Streamlit Community Cloud
+> собирает приложение быстро и без лишних тяжёлых пакетов (jupyter/sklearn там не нужны).
 
 ## Структура репозитория
 
